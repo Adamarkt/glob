@@ -244,9 +244,83 @@
         </ul>
       </div>
     </section>
+
+    <section id="contact" class="section section-white">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Contact direct</p>
+          <h2>Parlons de votre projet</h2>
+          <p>
+            Écrivez directement à <strong>contact@globall-group.ch</strong> ou utilisez le
+            formulaire ci-dessous pour transmettre votre demande à Glob All Group.
+          </p>
+        </div>
+
+        <form
+          class="contact-form reveal"
+          action="https://formsubmit.co/contact@globall-group.ch"
+          method="POST"
+        >
+          <input type="hidden" name="_subject" value="Nouvelle demande — Glob All Group" />
+          <input type="hidden" name="_template" value="table" />
+          <input type="hidden" name="_captcha" value="false" />
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="name">Nom / Entreprise *</label>
+              <input id="name" name="name" type="text" required placeholder="Votre nom ou société" />
+            </div>
+
+            <div class="form-field">
+              <label for="email">Adresse e-mail *</label>
+              <input id="email" name="email" type="email" required placeholder="vous@exemple.ch" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="phone">Téléphone</label>
+              <input id="phone" name="phone" type="tel" placeholder="+41 ..." />
+            </div>
+
+            <div class="form-field">
+              <label for="domain">Domaine concerné</label>
+              <select id="domain" name="domain">
+                <option value="Glob All Group (Demande générale)">Glob All Group — Demande générale</option>
+                <option value="Glob Solar — Photovoltaïque, stockage & borne">Glob Solar — Solaire, batteries &amp; borne</option>
+                <option value="Glob Toiture — Couverture, ferblanterie, étanchéité">Glob Toiture — Toiture &amp; enveloppe</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="message">Votre message *</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              required
+              placeholder="Décrivez votre projet, votre commune/canton et vos disponibilités..."
+            ></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-gold">Envoyer la demande</button>
+            <a href="mailto:contact@globall-group.ch" class="btn btn-navy">
+              Écrire à contact@globall-group.ch
+            </a>
+          </div>
+          <p class="form-note">
+            La première soumission depuis ce formulaire peut déclencher un e-mail de
+            confirmation automatique sur <strong>contact@globall-group.ch</strong> pour activer
+            la réception.
+          </p>
+        </form>
+      </div>
+    </section>
   </main>
 
-  <footer id="contact" class="site-footer">
+  <footer class="site-footer">
     <div class="container footer-grid">
       <div>
         <p class="footer-brand">GLOB <span>ALL</span> GROUP</p>
@@ -273,11 +347,11 @@
       </div>
 
       <div>
-        <h4>Urgence toiture</h4>
-        <p class="footer-phone">
-          <a href="tel:+41783443230">078 344 32 30</a>
+        <h4>Contact groupe</h4>
+        <p class="footer-email">
+          <a href="mailto:contact@globall-group.ch">contact@globall-group.ch</a>
         </p>
-        <p class="footer-small">Glob Toiture Sàrl · Fuite, tempête, intervention rapide</p>
+        <p class="footer-small">Glob All Group · Conthey, Suisse romande</p>
       </div>
     </div>
 
