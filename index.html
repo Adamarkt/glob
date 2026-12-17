@@ -251,19 +251,20 @@
           <p class="eyebrow">Contact direct</p>
           <h2>Parlons de votre projet</h2>
           <p>
-            Écrivez directement à <strong>contact@globall-group.ch</strong> ou utilisez le
-            formulaire ci-dessous pour transmettre votre demande à Glob All Group.
+            Remplissez le formulaire ci-dessous pour transmettre votre demande directement
+            à notre équipe en Suisse romande.
           </p>
         </div>
 
         <form
           class="contact-form reveal"
-          action="https://formsubmit.co/contact@globall-group.ch"
+          action="https://api.web3forms.com/submit"
           method="POST"
         >
-          <input type="hidden" name="_subject" value="Nouvelle demande — Glob All Group" />
-          <input type="hidden" name="_template" value="table" />
-          <input type="hidden" name="_captcha" value="false" />
+          <input type="hidden" name="access_key" value="REMPLACE_PAR_TA_CLE_WEB3FORMS" />
+          <input type="hidden" name="subject" value="Nouvelle demande — Glob All Group" />
+          <input type="hidden" name="from_name" value="Site Glob All Group" />
+          <input type="checkbox" name="botcheck" class="honeypot" tabindex="-1" autocomplete="off" />
 
           <div class="form-row">
             <div class="form-field">
@@ -306,14 +307,9 @@
 
           <div class="form-actions">
             <button type="submit" class="btn btn-gold">Envoyer la demande</button>
-            <a href="mailto:contact@globall-group.ch" class="btn btn-navy">
-              Écrire à contact@globall-group.ch
-            </a>
           </div>
           <p class="form-note">
-            La première soumission depuis ce formulaire peut déclencher un e-mail de
-            confirmation automatique sur <strong>contact@globall-group.ch</strong> pour activer
-            la réception.
+            Réponse assurée par notre équipe — Conthey (Valais) · Suisse romande.
           </p>
         </form>
       </div>
@@ -348,10 +344,9 @@
 
       <div>
         <h4>Contact groupe</h4>
-        <p class="footer-email">
-          <a href="mailto:contact@globall-group.ch">contact@globall-group.ch</a>
+        <p class="footer-small">
+          Passez par le formulaire de contact pour toute demande de renseignement ou de devis.
         </p>
-        <p class="footer-small">Glob All Group · Conthey, Suisse romande</p>
       </div>
     </div>
 
